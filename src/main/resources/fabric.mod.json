@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleesp",
+  "version": "${version}",
+  "name": "SimpleESP",
+  "description": "Client-side storage ESP: chests, shulkers, tracers and suspicious chunk finder with a ClickGUI.",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.example.simpleesp.SimpleESP"],
+    "client": ["com.example.simpleesp.SimpleESPClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
